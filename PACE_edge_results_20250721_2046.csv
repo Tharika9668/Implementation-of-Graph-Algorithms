@@ -1,0 +1,19 @@
+Algorithm,Topology,Vertices,Edges,Nodes with Image,Cost Function,Execution Time (s)
+greedy,barabasi_albert,64,183,35,2431.6178033592087,0.004246950149536133 seconds
+greedy,erdos_renyi,64,1417,59,1200.1191234560004,0.009441852569580078 seconds
+greedy,star,65,64,1,5877.957830541945,0.0020761489868164062 seconds
+greedy,balanced_tree,341,340,68,26427.009568698908,0.059884071350097656 seconds
+greedy,binomial_tree,-,-,-,-,Error
+greedy,newman_watts_strogatz,64,332,51,1431.4490283609734,0.0037870407104492188 seconds
+approximation,barabasi_albert,-,-,-,-,Error
+approximation,erdos_renyi,-,-,-,-,Error
+approximation,star,-,-,-,-,Error
+approximation,balanced_tree,-,-,-,-,Error
+approximation,binomial_tree,-,-,-,-,Error
+approximation,newman_watts_strogatz,-,-,-,-,Error
+genetic,barabasi_albert,-,-,-,-,Error
+genetic,erdos_renyi,-,-,-,-,Error
+genetic,star,-,-,-,-,Error
+genetic,balanced_tree,-,-,-,-,Error
+genetic,binomial_tree,-,-,-,-,Error
+genetic,newman_watts_strogatz,-,-,-,-,Error
